@@ -18,8 +18,8 @@ Open Source Contributions & Merged Pull Requests:
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
-| [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#832](https://github.com/Hebbian-Robotics/hflow/pull/832) | `Separate canonical preparation from downstream episode execution (#823)` | Dec 08, 2026 |
 | [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) | [#2147](https://github.com/superradcompany/microsandbox/pull/2147) | `fix(agentd): append only missing host CAs to the guest bundle` | Dec 01, 2026 |
+| [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#832](https://github.com/Hebbian-Robotics/hflow/pull/832) | `Separate canonical preparation from downstream episode execution (#823)` | Dec 08, 2026 |
 | [workersio/breakscale](https://github.com/workersio/breakscale) | [#136](https://github.com/workersio/breakscale/pull/136) | `fix(vendors): price AWS workers with the service sizes they share` | Nov 26, 2026 |
 | [pydantic/monty](https://github.com/pydantic/monty) | [#1410](https://github.com/pydantic/monty/pull/1410) | `Name the called function in `**` duplicate-keyword errors` | Nov 23, 2026 |
 | [Hebbian-Robotics/rua](https://github.com/Hebbian-Robotics/rua) | [#6](https://github.com/Hebbian-Robotics/rua/pull/6) | `Reconnect the station event stream after 30 seconds of silence` | Nov 21, 2026 |
