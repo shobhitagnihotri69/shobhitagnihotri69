@@ -14,10 +14,11 @@ Education:
 Open Source Contributions & Merged Pull Requests:
 <!-- START_MERGED_PRS -->
 <!-- Do not edit this section manually. It is automatically updated by GitHub Actions. -->
-> **Total Merged Pull Requests: 71** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
+> **Total Merged Pull Requests: 72** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
+| [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#859](https://github.com/Hebbian-Robotics/hflow/pull/859) | `refactor(app): separate gate and quarantine decisions from the processing loop (#854)` | Dec 23, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#857](https://github.com/Hebbian-Robotics/hflow/pull/857) | `refactor(checks): group trajectory measurement in a private module (#853)` | Dec 23, 2026 |
 | [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) | [#2147](https://github.com/superradcompany/microsandbox/pull/2147) | `fix(agentd): append only missing host CAs to the guest bundle` | Dec 01, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#832](https://github.com/Hebbian-Robotics/hflow/pull/832) | `Separate canonical preparation from downstream episode execution (#823)` | Dec 08, 2026 |
