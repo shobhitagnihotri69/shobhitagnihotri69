@@ -14,10 +14,11 @@ Education:
 Open Source Contributions & Merged Pull Requests:
 <!-- START_MERGED_PRS -->
 <!-- Do not edit this section manually. It is automatically updated by GitHub Actions. -->
-> **Total Merged Pull Requests: 72** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
+> **Total Merged Pull Requests: 73** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
+| [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | [#387](https://github.com/huggingface/Repo2RLEnv/pull/387) | `fix(trajectory): normalize Windows drive paths and recognize PowerShell` | Dec 27, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#859](https://github.com/Hebbian-Robotics/hflow/pull/859) | `refactor(app): separate gate and quarantine decisions from the processing loop (#854)` | Dec 23, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#857](https://github.com/Hebbian-Robotics/hflow/pull/857) | `refactor(checks): group trajectory measurement in a private module (#853)` | Dec 23, 2026 |
 | [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) | [#2147](https://github.com/superradcompany/microsandbox/pull/2147) | `fix(agentd): append only missing host CAs to the guest bundle` | Dec 01, 2026 |
