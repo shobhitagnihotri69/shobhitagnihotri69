@@ -14,10 +14,12 @@ Education:
 Open Source Contributions & Merged Pull Requests:
 <!-- START_MERGED_PRS -->
 <!-- Do not edit this section manually. It is automatically updated by GitHub Actions. -->
-> **Total Merged Pull Requests: 73** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
+> **Total Merged Pull Requests: 75** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
+| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1050](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1050) | `fix(web): surface native fallbackReason and warnings on LoadedModel (#1041)` | Dec 28, 2026 |
+| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1097](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1097) | `fix(jni): verify GetObjectClass and GetMethodID at remaining sites (#1079)` | Dec 28, 2026 |
 | [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | [#387](https://github.com/huggingface/Repo2RLEnv/pull/387) | `fix(trajectory): normalize Windows drive paths and recognize PowerShell` | Dec 27, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#859](https://github.com/Hebbian-Robotics/hflow/pull/859) | `refactor(app): separate gate and quarantine decisions from the processing loop (#854)` | Dec 23, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#857](https://github.com/Hebbian-Robotics/hflow/pull/857) | `refactor(checks): group trajectory measurement in a private module (#853)` | Dec 23, 2026 |
