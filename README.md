@@ -14,10 +14,11 @@ Education:
 Open Source Contributions & Merged Pull Requests:
 <!-- START_MERGED_PRS -->
 <!-- Do not edit this section manually. It is automatically updated by GitHub Actions. -->
-> **Total Merged Pull Requests: 75** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
+> **Total Merged Pull Requests: 76** across frontier AI agent runtimes, robotics foundation data pipelines, and developer tooling.
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
+| [Farama-Foundation/Arcade-Learning-Environment](https://github.com/Farama-Foundation/Arcade-Learning-Environment) | [#793](https://github.com/Farama-Foundation/Arcade-Learning-Environment/pull/793) | `Close the human render window in AtariEnv.close()` | Dec 28, 2026 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1050](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1050) | `fix(web): surface native fallbackReason and warnings on LoadedModel (#1041)` | Dec 28, 2026 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1097](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1097) | `fix(jni): verify GetObjectClass and GetMethodID at remaining sites (#1079)` | Dec 28, 2026 |
 | [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | [#387](https://github.com/huggingface/Repo2RLEnv/pull/387) | `fix(trajectory): normalize Windows drive paths and recognize PowerShell` | Dec 27, 2026 |
