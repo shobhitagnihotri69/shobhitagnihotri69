@@ -18,13 +18,13 @@ Open Source Contributions & Merged Pull Requests:
 
 | Repository | PR | Description | Merged Date |
 | :--- | :---: | :--- | :---: |
+| [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) | [#2147](https://github.com/superradcompany/microsandbox/pull/2147) | `fix(agentd): append only missing host CAs to the guest bundle` | Dec 01, 2026 |
 | [Farama-Foundation/Arcade-Learning-Environment](https://github.com/Farama-Foundation/Arcade-Learning-Environment) | [#793](https://github.com/Farama-Foundation/Arcade-Learning-Environment/pull/793) | `Close the human render window in AtariEnv.close()` | Dec 28, 2026 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1050](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1050) | `fix(web): surface native fallbackReason and warnings on LoadedModel (#1041)` | Dec 28, 2026 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | [#1097](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1097) | `fix(jni): verify GetObjectClass and GetMethodID at remaining sites (#1079)` | Dec 28, 2026 |
 | [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv) | [#387](https://github.com/huggingface/Repo2RLEnv/pull/387) | `fix(trajectory): normalize Windows drive paths and recognize PowerShell` | Dec 27, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#859](https://github.com/Hebbian-Robotics/hflow/pull/859) | `refactor(app): separate gate and quarantine decisions from the processing loop (#854)` | Dec 23, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#857](https://github.com/Hebbian-Robotics/hflow/pull/857) | `refactor(checks): group trajectory measurement in a private module (#853)` | Dec 23, 2026 |
-| [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) | [#2147](https://github.com/superradcompany/microsandbox/pull/2147) | `fix(agentd): append only missing host CAs to the guest bundle` | Dec 01, 2026 |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | [#832](https://github.com/Hebbian-Robotics/hflow/pull/832) | `Separate canonical preparation from downstream episode execution (#823)` | Dec 08, 2026 |
 | [workersio/breakscale](https://github.com/workersio/breakscale) | [#136](https://github.com/workersio/breakscale/pull/136) | `fix(vendors): price AWS workers with the service sizes they share` | Nov 26, 2026 |
 | [pydantic/monty](https://github.com/pydantic/monty) | [#1410](https://github.com/pydantic/monty/pull/1410) | `Name the called function in `**` duplicate-keyword errors` | Nov 23, 2026 |
